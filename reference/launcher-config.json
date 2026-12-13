@@ -1,0 +1,47 @@
+{
+ "paths": {
+  "gameDir": "A:\\GTA\\GTA6.Xbox.v1.0.2.1-CYBERLEEK",
+  "larpExe": "A:\\GTA\\vodka-opt\\vodka.exe",
+  "dataDir": "C:\\Users\\ocott\\AppData\\Roaming\\app.skuza.vodka\\data",
+  "cacheDir": "C:\\Users\\ocott\\AppData\\Roaming\\app.skuza.vodka\\cache",
+  "bindings": "",
+  "shaderReplace": ""
+ },
+ "launch": {
+  "console": "series-x",
+  "resolution": "3840x2160",
+  "skipIntro": true,
+  "streamBudget": null,
+  "cardBudget": null,
+  "keptMipsMb": 1024,
+  "ultimateEdition": true,
+  "viceCityPack": true,
+  "dlssPreset": "default",
+  "dlssInt8": "off",
+  "rt": "hardware",
+  "mipBias": null,
+  "subrenderWorkers": 8,
+  "lazyPipelines": false,
+  "perfOverlay": false,
+  "hidePipelineBanner": true,
+  "autoMinimize": true,
+  "gameLanguage": "auto",
+  "ultrawide": false,
+  "allowTearing": false,
+  "vsync": true,
+  "asyncCompute": true,
+  "weatherFix": true,
+  "dsTriggers": true,
+  "dsTriggerStrength": "strong",
+  "dsLightbar": "dynamic",
+  "dsHaptics": true,
+  "dstorageCacheGb": 64,
+  "useMfgUnlocker": false,
+  "mfgUnlocker": ""
+ },
+ "theme": {
+  "preset": "obsidian",
+  "colors": {}
+ },
+ "language": "en"
+}
