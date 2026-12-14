@@ -10,6 +10,11 @@ Personal/private reference. No game files, no binaries committed (they live on `
 
 ## Golden exe identity (SHA-256)
 
+> **⚠ SUPERSEDED (2026-12-13 night).** The golden exe is now the **24-PR wave-4 build**
+> `2c5a6bf5d2ca172a7dbc6abb78c895d3d56c601b60e9df0fe7a74f90f3ae1145` (HEAD `ab5ea48` on `w4/verified`).
+> Current tuning + full field report: **`reference/field-report-20261213.md`** and `reference/wave4-update-20261213.md`.
+> Golden `settings.ini` in this repo = the live working profile (SHA `4af8eeae…f3e8b4`).
+
 | File | SHA-256 | Bytes |
 |---|---|---|
 | `vodka.exe` | `00ff3ce428bb9c629b5b62182a5a728b05a49eef10fef2aaf2237b817563a567` | 27,956,224 |
@@ -28,6 +33,7 @@ Personal/private reference. No game files, no binaries committed (they live on `
 
 | Exe | Meaning | SHA-256 |
 |---|---|---|
+| `vodka.exe.bak-before-wave4` | 22-PR (texture-bias build, pre wave-4) | `00ff3ce428bb9c629b5b62182a5a728b05a49eef10fef2aaf2237b817563a567` |
 | `vodka.exe.bak-21pr-wave3` | 21-PR fused + wave-3 (pre texture-bias) | `911ac0583f9aa79933be470b2f0e1ecad13c81e0c7f54d7984fff75415ea6e29` |
 | `vodka.exe.bak-21pr` | 21-PR fused (pre wave-3) | `915f952e685ae4b71eb3e38ffc4db2536edab431dfec63475d9d23e131e526d4` |
 | `vodka.exe.bak-15pr` | 15-PR (LOD wave) | `b437115eb0c4325338229b153f877ab6193b94f18ef2387329de4e27bf8895f3` |
