@@ -2,7 +2,9 @@
 
 **This is the known-good baseline. If anything ever breaks, this is what "correct" looks like — restore from here, never guess.**
 
-Personal/private reference. No game files, no binaries committed (they live on `A:` — hashes below are the identity).
+> 🌐 **Community preset published:** [`community-presets/`](community-presets/README.md) — our full tested `settings.ini` + reasoning (RTX 5080 / 7950X3D, 30 fps lock, fidelity-first) for anyone running **official vodka**. Includes the loader gotchas (DOF off, rt_local_shadows=low, legal water_reflection values, discrete-menu validation traps).
+
+Personal reference. No game files, no binaries committed (they live on `A:` — hashes below are the identity).
 
 - Machine: RTX 5080 16 GB (driver 617.42) · Ryzen 9 7950X3D · 32 GB DDR5-6000 · Win11 Pro 26300 · game `A:\GTA\GTA6.Xbox.v1.0.2.1-CYBERLEEK\game_scarlett_master.exe` (Xbox Series dump)
 - Baseline date: 2026-12-13 (verified in play: night scenes clean, steady ~60 presented with 30 fps lock + FG 2x, VRAM inside budget, no crashes)
